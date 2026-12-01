@@ -19,8 +19,6 @@ Module 0 — Orientation: What JavaScript Is and Why It Exists
 - The call stack, heap, event loop (conceptual preview — full treatment later)
 - The language's design philosophy
 - Prototype-based, multi-paradigm, dynamically typed, single-threaded + event loop
-- "Good parts" vs historical warts (why `==` is dangerous, `var` hoisting, etc.)
-- Goal: Understand what you're learning and where it lives before writing a line.
 
 Module 1 — Setting Up and First Principles
 
@@ -31,6 +29,7 @@ Module 1 — Setting Up and First Principles
 - Semicolons, ASI (automatic semicolon insertion) — the real rules
 - Comments, whitespace, identifiers, reserved words
 - Case sensitivity, Unicode in identifiers
+- Naming conventions (files/folders/program)
 
 Module 2 — Values, Types, and Coercion (the foundation everything sits on)
 
